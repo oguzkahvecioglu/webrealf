@@ -27,127 +27,127 @@ SPOTS = {
     "med_a": {
         "capacity": 60, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 10, "default": 15
+            (8, 10): 32, (10, 12): 40, (12, 14): 48,
+            (14, 17): 42, (17, 20): 45, (20, 22): 39, "default": 6
         }
     },
     "med_b": {
         "capacity": 80, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 20, (9, 11): 30, (11, 13): 65,
-            (13, 15): 45, (15, 17): 25, (17, 20): 35, "default": 20
+            (8, 12): 18, (12, 14): 54, (14, 17): 36,
+            (17, 20): 50, (20, 22): 20, "default": 6
         }
     },
     "med_c": {
         "capacity": 50, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 10, (9, 11): 20, (11, 13): 40,
-            (13, 15): 30, (15, 17): 15, (17, 20): 20, "default": 10
+            (8, 12): 10, (12, 14): 33, (14, 17): 21,
+            (17, 20): 30, (20, 22): 12, "default": 4
         }
     },
     "k_e": {
         "capacity": 120, "stay_minutes": 35, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 30, (9, 11): 50, (11, 13): 90,
-            (13, 15): 70, (15, 17): 40, (17, 20): 55, "default": 30
+            (8, 12): 28, (12, 14): 88, (14, 17): 76,
+            (17, 20): 84, (20, 22): 50, "default": 10
         }
     },
     "cajun_corner": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 40, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 6, (12, 14): 30, (14, 17): 17,
+            (17, 20): 28, (20, 22): 10, "default": 2
         }
     },
     "itu_sofra_borek": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 35, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 9, (12, 14): 24, (14, 17): 13,
+            (17, 20): 21, (20, 22): 6, "default": 2
         }
     },
     "seyri_restaurant": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 60, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 10, (12, 14): 42, (14, 17): 24,
+            (17, 20): 40, (20, 22): 14, "default": 3
         }
     },
     "big_slice": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 35, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 5, (12, 14): 25, (14, 17): 15,
+            (17, 20): 24, (20, 22): 9, "default": 2
         }
     },
     "mekansal": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 45, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 8, (12, 14): 31, (14, 17): 19,
+            (17, 20): 30, (20, 22): 11, "default": 3
         }
     },
     "tost_akademisi": {
         "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 7, (12, 14): 22, (14, 17): 12,
+            (17, 20): 19, (20, 22): 6, "default": 2
         }
     },
     "fanfan": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 50, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 12, (12, 14): 36, (14, 17): 34,
+            (17, 20): 35, (20, 22): 22, "default": 4
         }
     },
     "bluff": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 40, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 9, (12, 14): 27, (14, 17): 25,
+            (17, 20): 26, (20, 22): 16, "default": 3
         }
     },
     "selfis_sutis": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 45, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 10, (12, 14): 30, (14, 17): 28,
+            (17, 20): 31, (20, 22): 18, "default": 3
         }
     },
     "kovan": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 60, "stay_minutes": 25, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 14, (12, 14): 42, (14, 17): 40,
+            (17, 20): 44, (20, 22): 38, "default": 5
         }
     },
     "yemekhane_1": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 150, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 15, (12, 14): 120, (14, 17): 25,
+            (17, 20): 110, (20, 22): 10, "default": 0
         }
     },
     "yemekhane_2": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 150, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 12, (12, 14): 115, (14, 17): 20,
+            (17, 20): 102, (20, 22): 8, "default": 0
         }
     },
     "yemekhane_3": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 120, "stay_minutes": 20, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 10, (12, 14): 90, (14, 17): 18,
+            (17, 20): 80, (20, 22): 6, "default": 0
         }
     },
     "mustafa_inan_kutuphane": {
-        "capacity": 30, "stay_minutes": 20, "rating_minutes": 45,
+        "capacity": 200, "stay_minutes": 45, "rating_minutes": 45,
         "schedule": {
-            (8, 9): 15, (9, 11): 25, (11, 13): 50,
-            (13, 15): 35, (15, 17): 20, (17, 20): 30, "default": 15
+            (8, 12): 44, (12, 14): 90, (14, 17): 124,
+            (17, 20): 116, (20, 22): 96, "default": 20
         }
     },
 }
